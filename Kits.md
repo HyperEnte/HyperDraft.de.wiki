@@ -10,10 +10,11 @@
 # C
 + Chest Looter
 + Catacomber
-+ Cheese
++ Chicken
 # D
 + Dragon
 + Defender
 + Demon
 # E
 + Explorer
++ Engeneer
