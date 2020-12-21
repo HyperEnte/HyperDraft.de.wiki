@@ -7,4 +7,13 @@
 + Berserk
 + Builder
 + Baiter
-+ Boil
+# C
++ Chest Looter
++ Catacomber
++ Cheese
+# D
++ Dragon
++ Defender
++ Demon
+# E
++ Explorer
