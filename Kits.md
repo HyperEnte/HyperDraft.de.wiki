@@ -22,10 +22,13 @@
 + Carpenter
 + Cook
 + Cannoneer
++ Crafter
++ Creeper
 # D
 + Dragon
 + Defender
 + Demon
++ Death
 # E
 + Explorer
 + Engeneer
@@ -45,6 +48,7 @@
 + Guildmaster
 + Giraffe
 + Grenade
++ Ghost
 # H
 + Hardener
 + Hyper
@@ -65,6 +69,7 @@
 + Miner
 + Merchant
 + Mage
++ MLG
 # N
 + Netherking
 + Ninetale
@@ -86,6 +91,7 @@
 + Racer
 + Robber
 + Rookie
++ Rabbit
 # S
 + Superhero
 + Swordmaster
@@ -95,6 +101,7 @@
 + Scout
 + Salmon
 + Slime
++ Spider
 # T
 + Tank
 + Tracer
@@ -110,6 +117,7 @@
 + Wizard
 + Witch
 + Watchman
++ Wolf
 # X
 ---
 # Y
