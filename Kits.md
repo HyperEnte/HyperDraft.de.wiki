@@ -1,4 +1,4 @@
-# [A](https://github.com/HyperEnte/HyperDraft.de/wiki/Kits)
+# [A](https://github.com/HyperEnte/HyperDraft.de/wiki/Kits---A)
 + Archer
 + Archeologist
 + Assasin
