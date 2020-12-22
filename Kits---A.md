@@ -47,4 +47,21 @@ Damage (Direkt) | Damage (Spells) | Health | Speed
 - Iron Boots x1
 
 ## Artist
+Damage (Direkt) | Damage (Spells) | Health | Speed
+--- | --- | --- | ---
+| +- 0% | +- 0% | 40 (20❤) | +- 0%
+
+### Items
+- Wooden Sword (Sharpness 5)  x1
+- Leather Armor (Full) x1
+
 ## Armourer
+Damage (Direkt) | Damage (Spells) | Health | Speed
+--- | --- | --- | ---
+| +- 0% | +- 0% | 30 (15❤) | - 15%
+
+### Items
+- Random Helmet x1
+- Random Chestplate x1
+- Random Pants x1
+- Random Boots x1
