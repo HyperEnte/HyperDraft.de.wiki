@@ -6,7 +6,7 @@
 + Alchemist
 + Artist
 + Armourer
-# B
+# [B](https://github.com/HyperEnte/HyperDraft.de/wiki/Kits---B)
 + Berserk
 + Builder
 + Baiter
