@@ -4,14 +4,22 @@
 + Assasin
 + Attacker
 + Alchemist
++ Artist
++ Armourer
 # B
 + Berserk
 + Builder
 + Baiter
++ Butcher
++ Baker
++ Blacksmith
 # C
 + Chest Looter
 + Catacomber
 + Chicken
++ Collector
++ Carpenter
++ Cook
 # D
 + Dragon
 + Defender
@@ -19,10 +27,12 @@
 # E
 + Explorer
 + Engeneer
++ Exorcist
 # F
 + Feather
 + Fighter
 + Fisher
++ Farmer
 # G
 + Gardener
 + Guildmaster
@@ -43,6 +53,7 @@
 + Leacher
 # M
 + Miner
++ Merchant
 + Mage
 # N
 + Netherking
@@ -62,9 +73,11 @@
 # S
 + Superhero
 + Swordmaster
++ Stonemason
 # T
 + Tank
 + Tracer
++ Tanner
 # U
 + Uber
 + Ultra
@@ -74,6 +87,7 @@
 # W
 + Wizard
 + Witch
++ Watchman
 # X
 ---
 # Y
