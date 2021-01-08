@@ -1,1 +1,1 @@
-### SkyWars Wiki
+# SkyWars Wiki
