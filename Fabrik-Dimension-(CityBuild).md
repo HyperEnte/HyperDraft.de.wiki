@@ -1,2 +1,2 @@
 ## Fabrik Dimension
-Die Fabrik ist eine Temporäre Dimension für die Beta von CityBuild
+Die Fabrik ist eine temporäre Dimension für die Beta von CityBuild
